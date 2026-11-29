@@ -2,7 +2,7 @@
 dhcp
 # 全量走腾讯云 COS（小文件+大 wim）
 set base-url https://ipxe-boot.onrender.com
-set wim-url http://78.154.103.29:13656/d/lwsdn/app/boot.wim?sign=4Gr5qwjKSV0gUS6pd3QMFxi-7IsRoNQeGL1v1SCs4aQ=:0
+set wim-url https://2.lwxdn.de5.net/d/lwsdn/app/boot.wim
 iseq ${platform} efi && goto uefi || goto bios
 :uefi
 kernel ${base-url}/boot/wimboot gui
